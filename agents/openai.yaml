@@ -1,0 +1,4 @@
+interface:
+  display_name: "Multi-Window M v0.4.0"
+  short_description: "Coordinate long projects across sessions and agents"
+  default_prompt: "使用 $multi-window-m-040 接续长期项目。先核对现状和目标，按需分工，集成后验证。"
